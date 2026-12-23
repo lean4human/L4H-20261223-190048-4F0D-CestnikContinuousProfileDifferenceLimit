@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "a07544c63acf75105d0bbb2e67d75d83d9e8a7859e7eb9f114f8cfbab84f3efd",
-      "source": {
-        "revision": "55c1263b478072e98edefd9c73199500a1761305",
-        "path": "README.md",
-        "sha256": "af961a596808eea553d0ec18b8a6f2506df0b3ced8aae935669a029a83c052ff",
-        "authors": [
-          "Rok Cestnik"
-        ],
-        "locator": "Rok Cestnik, OEIS A399998, revision six, line seven, continuous model in the second sentence.",
-        "prior_credit": "Rok Cestnik gives this continuous approximation in A399998 as motivation for the discrete conjecture. The entry reports the balance without a written proof."
-      },
       "reading": {
         "en": {
           "statement": "Let $f(x)=2^{1/4}\\sqrt{x}$ for $x\\ge0$. The continuous model has the limiting difference\n$$\\lim_{x\\to+\\infty}\\left[f(x+1)-f\\bigl(x-f(f(x))^2\\bigr)\\right]=1.$$",
@@ -35,7 +23,43 @@
           "title": "Cestnik 连续模型中的函数差极限",
           "value": "检验连续近似的差值极限，无须预设整数数列存在或满足某种增长规律。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For inputs at least four the backward argument is nonnegative, since the squared composition equals the square root of the input times the fourth root of eight. Extending the real square root by zero on negative inputs has no effect on this limit.",
+        "correspondence": {
+          "conclusion": "The difference of the two function values tends to one.",
+          "correspondence": "The function is applied twice before squaring the value. Its square is subtracted from the original input. Equivalence to the constant one is convergence to one. For inputs at least four the backward argument is nonnegative, since the squared composition equals the square root of the input times the fourth root of eight. Extending the real square root by zero on negative inputs has no effect on this limit.",
+          "definitions": "The variable is real and tends to positive infinity. All square roots are nonnegative. The expression only needs to be evaluated for sufficiently large inputs.",
+          "hypotheses": "The displayed square root function on nonnegative real arguments.",
+          "reviewer": "site-review-cv_LJUi1cohW6jcXpGH60aJHR_EVuCoLRLPyhckeoNk",
+          "scope": "For inputs at least four the backward argument is nonnegative, since the squared composition equals the square root of the input times the fourth root of eight. Extending the real square root by zero on negative inputs has no effect on this limit.",
+          "source_statement": "Let $f(x)=2^{1/4}\\sqrt{x}$ for $x\\ge0$. The continuous model has the limiting difference\n$$\\lim_{x\\to+\\infty}\\left[f(x+1)-f\\bigl(x-f(f(x))^2\\bigr)\\right]=1.$$"
+        },
+        "dependencies": "Real arithmetic, square roots and limits at positive infinity.",
+        "domains": "The variable is real and tends to positive infinity. All square roots are nonnegative. The expression only needs to be evaluated for sufficiently large inputs.",
+        "evidence": {
+          "audit_sha256": "b9592f587ab3443a6d6d7fe8c8a5c0d607ff0f124f932e6c3a4292eb3b6fa32b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "66460cddce1646247c5db29920454123b459253b1cc617e185d8024da8836200"
+        },
+        "nonvacuity": "At four all the arguments are positive. The domain contains the entire ray from four onwards.",
+        "preparer": "site-publication-55c1263b478072e98edefd9c73199500a1761305",
+        "reviewer": "site-review-cv_LJUi1cohW6jcXpGH60aJHR_EVuCoLRLPyhckeoNk",
+        "source_sha256": "af961a596808eea553d0ec18b8a6f2506df0b3ced8aae935669a029a83c052ff",
+        "target_digest": "a07544c63acf75105d0bbb2e67d75d83d9e8a7859e7eb9f114f8cfbab84f3efd"
+      },
+      "source": {
+        "authors": [
+          "Rok Cestnik"
+        ],
+        "locator": "Rok Cestnik, OEIS A399998, revision six, line seven, continuous model in the second sentence.",
+        "path": "README.md",
+        "prior_credit": "Rok Cestnik gives this continuous approximation in A399998 as motivation for the discrete conjecture. The entry reports the balance without a written proof.",
+        "revision": "55c1263b478072e98edefd9c73199500a1761305",
+        "sha256": "af961a596808eea553d0ec18b8a6f2506df0b3ced8aae935669a029a83c052ff"
+      },
+      "state": "ready",
+      "target_digest": "a07544c63acf75105d0bbb2e67d75d83d9e8a7859e7eb9f114f8cfbab84f3efd"
     }
   }
 }
