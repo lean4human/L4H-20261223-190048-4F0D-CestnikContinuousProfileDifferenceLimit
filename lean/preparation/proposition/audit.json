@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The retreat argument is eventually nonnegative. Writing the square root of the input as t, this follows when t is at least the cube of the positive profile constant.",
+      "clause": "profile",
+      "conclusion": "The continuous profile is the square root times the positive fourth root of two. Two nested positive square roots in Lean produce that coefficient.",
+      "definitions": "The continuous profile is the square root times the positive fourth root of two. Two nested positive square roots in Lean produce that coefficient.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The profile is defined on the eventual positive domain and neither denominator of the rationalized expression vanishes there. The limit is one after the explicit calculation.",
+      "quantifiers": "The variable is real and tends to positive infinity. Only sufficiently large positive inputs are relevant to the particular limit.",
+      "scope_and_credit": "Cestnik's line seven identifies the continuum model as a separate balance calculation. The result is about the real profile only.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The retreat argument is eventually nonnegative. Writing the square root of the input as t, this follows when t is at least the cube of the positive profile constant.",
+      "clause": "advance",
+      "conclusion": "The first term shifts the real input forward by one, exactly as in the displayed continuous approximation.",
+      "definitions": "The first term shifts the real input forward by one, exactly as in the displayed continuous approximation.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The profile is defined on the eventual positive domain and neither denominator of the rationalized expression vanishes there. The limit is one after the explicit calculation.",
+      "quantifiers": "The variable is real and tends to positive infinity. Only sufficiently large positive inputs are relevant to the particular limit.",
+      "scope_and_credit": "Cestnik's line seven identifies the continuum model as a separate balance calculation. The result is about the real profile only.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The retreat argument is eventually nonnegative. Writing the square root of the input as t, this follows when t is at least the cube of the positive profile constant.",
+      "clause": "composition",
+      "conclusion": "Two applications of the profile are composed before squaring. For nonnegative inputs this gives the cube of the fourth-root constant times the square root of the input.",
+      "definitions": "Two applications of the profile are composed before squaring. For nonnegative inputs this gives the cube of the fourth-root constant times the square root of the input.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The profile is defined on the eventual positive domain and neither denominator of the rationalized expression vanishes there. The limit is one after the explicit calculation.",
+      "quantifiers": "The variable is real and tends to positive infinity. Only sufficiently large positive inputs are relevant to the particular limit.",
+      "scope_and_credit": "Cestnik's line seven identifies the continuum model as a separate balance calculation. The result is about the real profile only.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The retreat argument is eventually nonnegative. Writing the square root of the input as t, this follows when t is at least the cube of the positive profile constant.",
+      "clause": "retreat",
+      "conclusion": "The second term uses the profile at the real argument obtained by subtracting that squared composition. The argument is nonnegative for every sufficiently large positive input.",
+      "definitions": "The second term uses the profile at the real argument obtained by subtracting that squared composition. The argument is nonnegative for every sufficiently large positive input.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The profile is defined on the eventual positive domain and neither denominator of the rationalized expression vanishes there. The limit is one after the explicit calculation.",
+      "quantifiers": "The variable is real and tends to positive infinity. Only sufficiently large positive inputs are relevant to the particular limit.",
+      "scope_and_credit": "Cestnik's line seven identifies the continuum model as a separate balance calculation. The result is about the real profile only.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The retreat argument is eventually nonnegative. Writing the square root of the input as t, this follows when t is at least the cube of the positive profile constant.",
+      "clause": "limit",
+      "conclusion": "Rationalize the difference and divide the numerator and denominator by the square root of the input. The denominator tends to two and the numerator to the fourth power of the profile constant, which is two.",
+      "definitions": "Rationalize the difference and divide the numerator and denominator by the square root of the input. The denominator tends to two and the numerator to the fourth power of the profile constant, which is two.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The profile is defined on the eventual positive domain and neither denominator of the rationalized expression vanishes there. The limit is one after the explicit calculation.",
+      "quantifiers": "The variable is real and tends to positive infinity. Only sufficiently large positive inputs are relevant to the particular limit.",
+      "scope_and_credit": "Cestnik's line seven identifies the continuum model as a separate balance calculation. The result is about the real profile only.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "66460cddce1646247c5db29920454123b459253b1cc617e185d8024da8836200",
+  "repository": "lean4human/L4H-20261223-190048-4F0D-CestnikContinuousProfileDifferenceLimit",
+  "reviewer_operation": "site-review-cv_LJUi1cohW6jcXpGH60aJHR_EVuCoLRLPyhckeoNk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The continuous model has the claimed limit. Rationalizing its two square roots yields a numerator with limiting factor equal to the fourth power of the profile constant and a denominator with limiting factor two. The separate clause entries match the complete assigned excerpts and Lean fragments in their original order.",
+  "source_digest": "af961a596808eea553d0ec18b8a6f2506df0b3ced8aae935669a029a83c052ff",
+  "target_id": "proposition"
+}
