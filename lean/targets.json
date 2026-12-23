@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-190048-4F0D-CestnikContinuousProfileDifferenceLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a07544c63acf75105d0bbb2e67d75d83d9e8a7859e7eb9f114f8cfbab84f3efd",
+      "source": {
+        "revision": "55c1263b478072e98edefd9c73199500a1761305",
+        "path": "README.md",
+        "sha256": "af961a596808eea553d0ec18b8a6f2506df0b3ced8aae935669a029a83c052ff",
+        "authors": [
+          "Rok Cestnik"
+        ],
+        "locator": "Rok Cestnik, OEIS A399998, revision six, line seven, continuous model in the second sentence.",
+        "prior_credit": "Rok Cestnik gives this continuous approximation in A399998 as motivation for the discrete conjecture. The entry reports the balance without a written proof."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $f(x)=2^{1/4}\\sqrt{x}$ for $x\\ge0$. The continuous model has the limiting difference\n$$\\lim_{x\\to+\\infty}\\left[f(x+1)-f\\bigl(x-f(f(x))^2\\bigr)\\right]=1.$$",
+          "title": "The limiting difference in Cestnik’s continuous model",
+          "value": "The limiting difference tests the continuous approximation independently of the existence or growth of the integer sequence."
+        },
+        "zh": {
+          "statement": "对 $x\\ge0$，令 $f(x)=2^{1/4}\\sqrt{x}$。连续模型中的函数差满足\n$$\\lim_{x\\to+\\infty}\\left[f(x+1)-f\\bigl(x-f(f(x))^2\\bigr)\\right]=1.$$",
+          "title": "Cestnik 连续模型中的函数差极限",
+          "value": "检验连续近似的差值极限，无须预设整数数列存在或满足某种增长规律。"
+        }
+      }
+    }
+  }
 }
